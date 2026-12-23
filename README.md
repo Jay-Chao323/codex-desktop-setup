@@ -2,27 +2,27 @@
 
 ## 一、所需环境与工具：
 
-**操作系统：**Windows需10版本 2004（build 19041）及以上。
+**操作系统：** Windows需10版本 2004（build 19041）及以上。
 
-**Linux：**桌面端暂未提供，只能用 CLI 或 IDE 插件。
+**Linux：** 桌面端暂未提供，只能用 CLI 或 IDE 插件。
 
-**账号：**ChatGPT 账号（Plus / Pro / Business / Edu / Enterprise 含 Codex 额度），或 OpenAI API Key以及第三方中转API Key（按量付费）。
+**账号：** ChatGPT 账号（Plus / Pro / Business / Edu / Enterprise 含 Codex 额度），或 OpenAI API Key以及第三方中转API Key（按量付费）。
 
-**网络：**安装包下载、登录授权与模型请求都需访问 openai 域名，国内环境需要**科学上网**（科学上网方法可以评论区留言）
+**网络：** 安装包下载、登录授权与模型请求都需访问 openai 域名，国内环境需要**科学上网**（科学上网方法可以评论区留言）
 
 **官方入口：**
 
 - <https://developers.openai.com/codex/app>（官方下载入口）
 - <https://chatgpt.com/codex>
 
-**工具：**[**CC Switch—统一管理你的 AI 编程工具工作流**](https://ccswitch.io/zh/)
+**工具：** [**CC Switch—统一管理你的 AI 编程工具工作流**](https://ccswitch.io/zh/)
 
 下载安装CC Switch工具，该工具可一键配置官方或第三方API Key，方便一键切换模型。
 
 ## 二、下载与安装：（前两种方式都需要科学上网）
 
-1. **方式一：Microsoft Store（推荐）**在商店搜索 Codex，确认发行者为 OpenAI 后点击安装。
-2. **方式二：官方网页安装器**在官方页面下载安装包（文件名通常为 ChatGPT Installer.exe，仅 1 MB 多，属于引导安装器，运行时联网拉取主程序）。
+1. **方式一：Microsoft Store（推荐）** 在商店搜索 Codex，确认发行者为 OpenAI 后点击安装。
+2. **方式二：官方网页安装器** 在官方页面下载安装包（文件名通常为 ChatGPT Installer.exe，仅 1 MB 多，属于引导安装器，运行时联网拉取主程序）。
 3. **方式三：国内直接下载安装包**[**codex安装包（windows、macOS、Linux都有）**](https://pan.quark.cn/s/6b915c17a3d6#/list/share)进入链接后选择历史版本，尽量选择最新的版本下载安装。
 4. 安装完成后从开始菜单搜索**chatgpt**，然后点击启动。
 
@@ -42,7 +42,7 @@
 
 ## 四、API 配置（第三方中转）：
 
-> 🔔 **推荐一个作者自己在用的第三方中转站：**<https://a6api.ai/?auth=register&aff=yD6j>
+> 🔔 **推荐一个作者自己在用的第三方中转站：** <https://a6api.ai/?auth=register&aff=yD6j>
 >
 > 该中转站每天都有**ChatGPT 6.2 sol**限时免费活动，每天限免100次，活动时间一直持续到2027年3月31日，适合先小额尝试。（PS：不是打广告，是真的自己在用！！！）
 
@@ -88,10 +88,10 @@
 
 ## 五、常见问题：
 
-- **打开后找不到 Codex 入口：**新版把 ChatGPT 与 Codex 合并在同一客户端里，用输入框的模式切换（ChatGPT / Codex）而非找两个应用。
-- **401 / Unauthorized：**密钥没被读到。先确认环境变量在图形环境下可见，再用测试命令验证密钥可用。
-- **404 Not Found：**base_url 路径错，按文档删掉或补上 /v1。
-- **提示模型不存在：**model 写的名字与网关模型列表不一致，复制控制台里的原始 ID。
-- **改完配置仍走官方模型：**没完全退出重启，或 model_provider 与 [model_providers.xxx] 名字不一致。
-- **请求一直转圈：**代理只作用在浏览器，桌面应用流量没走代理，改用全局 / TUN 模式。
-- **配置改坏起不来：**删掉 config.toml 重开 App，会回退到官方默认配置。
+- **打开后找不到 Codex 入口：** 新版把 ChatGPT 与 Codex 合并在同一客户端里，用输入框的模式切换（ChatGPT / Codex）而非找两个应用。
+- **401 / Unauthorized：** 密钥没被读到。先确认环境变量在图形环境下可见，再用测试命令验证密钥可用。
+- **404 Not Found：** base_url 路径错，按文档删掉或补上 /v1。
+- **提示模型不存在：** model 写的名字与网关模型列表不一致，复制控制台里的原始 ID。
+- **改完配置仍走官方模型：** 没完全退出重启，或 model_provider 与 [model_providers.xxx] 名字不一致。
+- **请求一直转圈：** 代理只作用在浏览器，桌面应用流量没走代理，改用全局 / TUN 模式。
+- **配置改坏起不来：** 删掉 config.toml 重开 App，会回退到官方默认配置。
